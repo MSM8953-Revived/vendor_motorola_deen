@@ -6602,7 +6602,6 @@ cc_prebuilt_library_shared {
                 "libhardware",
                 "libqdMetaData",
                 "libsync",
-                "libgrallocutils",
                 "libc++",
                 "libc",
                 "libm",
