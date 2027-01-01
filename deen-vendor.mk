@@ -284,7 +284,8 @@ PRODUCT_PACKAGES += \
     mm-qcamera-daemon
 
 PRODUCT_PACKAGES += \
-    rmt_storage
+    rmt_storage \
+    sensors.qti
 
 PRODUCT_PACKAGES += \
     libgralloc1
